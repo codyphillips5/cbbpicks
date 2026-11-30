@@ -22,7 +22,7 @@ var tournColor = "";
 
 var standings, teams, resultsList, usersList;
 game = 0;
-totalWeek = 4;
+totalWeek = 5;
 
 var weekFetches = [];
 for (var wi = 1; wi <= totalWeek; wi++) {
