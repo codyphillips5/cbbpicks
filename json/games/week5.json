@@ -2,13 +2,13 @@
   "games": [
 	{
 		"gameId" : 1,
-		"awayTeam" : "SCAR",
-		"homeTeam" : "NCST",
-		"favorite" : "NCST",
+		"awayTeam" : "PITT",
+		"homeTeam" : "MIZ",
+		"favorite" : "MIZ",
 		"spread" : "-",
 		"gameTime" : "2026-12-02T00:00Z",
-		"channel" : "ACCN",
-		"foxId" : 401918962,
+		"channel" : "SECN",
+		"foxId" : 401909710,
 		"active" : false
     },
 	{
@@ -16,7 +16,7 @@
 		"awayTeam" : "TEX",
 		"homeTeam" : "LOU",
 		"favorite" : "LOU",
-		"spread" : "-",
+		"spread" : 4.5,
 		"gameTime" : "2026-12-02T02:00Z",
 		"channel" : "ESPN2",
 		"foxId" : 401906870,
@@ -26,8 +26,8 @@
 		"gameId" : 3,
 		"awayTeam" : "MISS",
 		"homeTeam" : "VT",
-		"favorite" : "VT",
-		"spread" : "-",
+		"favorite" : "MISS",
+		"spread" : 1.5,
 		"gameTime" : "2026-12-02T02:00Z",
 		"channel" : "ACCN",
 		"foxId" : 401920383,
