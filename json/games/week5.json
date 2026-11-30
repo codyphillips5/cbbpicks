@@ -13,17 +13,6 @@
     },
 	{
 		"gameId" : 2,
-		"awayTeam" : "DUKE",
-		"homeTeam" : "FLA",
-		"favorite" : "FLA",
-		"spread" : "-",
-		"gameTime" : "2026-12-02T02:30Z",
-		"channel" : "ESPN",
-		"foxId" : 401906775,
-		"active" : false
-    },
-	{
-		"gameId" : 3,
 		"awayTeam" : "MISS",
 		"homeTeam" : "VT",
 		"favorite" : "VT",
@@ -31,6 +20,17 @@
 		"gameTime" : "2026-12-02T02:00Z",
 		"channel" : "ACC Network",
 		"foxId" : 401920383,
+		"active" : false
+    },
+	{
+		"gameId" : 3,
+		"awayTeam" : "DUKE",
+		"homeTeam" : "FLA",
+		"favorite" : "FLA",
+		"spread" : "-",
+		"gameTime" : "2026-12-02T02:30Z",
+		"channel" : "ESPN",
+		"foxId" : 401906775,
 		"active" : false
     },
 	{
