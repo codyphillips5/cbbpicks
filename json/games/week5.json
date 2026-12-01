@@ -5,11 +5,11 @@
 		"awayTeam" : "PITT",
 		"homeTeam" : "MIZ",
 		"favorite" : "MIZ",
-		"spread" : 6.5,
+		"spread" : 7.5,
 		"gameTime" : "2026-12-02T00:00Z",
 		"channel" : "SECN",
 		"foxId" : 401909710,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 2,
@@ -20,18 +20,18 @@
 		"gameTime" : "2026-12-02T02:00Z",
 		"channel" : "ESPN2",
 		"foxId" : 401906870,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 3,
 		"awayTeam" : "MISS",
 		"homeTeam" : "VT",
-		"favorite" : "MISS",
+		"favorite" : "VT",
 		"spread" : 1.5,
 		"gameTime" : "2026-12-02T02:00Z",
 		"channel" : "ACCN",
 		"foxId" : 401920383,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 4,
