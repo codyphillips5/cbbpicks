@@ -9,7 +9,9 @@
 		"gameTime" : "2026-12-02T00:00Z",
 		"channel" : "SECN",
 		"foxId" : 401909710,
-		"active" : true
+		"awayScore" : 74,
+		"homeScore" : 61,
+		"cover" : "PITT"
     },
 	{
 		"gameId" : 2,
