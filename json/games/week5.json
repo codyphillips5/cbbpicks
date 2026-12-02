@@ -44,11 +44,11 @@
 		"awayTeam" : "VANDY",
 		"homeTeam" : "ND",
 		"favorite" : "VANDY",
-		"spread" : 6.5,
+		"spread" : 5.5,
 		"gameTime" : "2026-12-03T00:15Z",
 		"channel" : "ACCN",
 		"foxId" : 401921647,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 5,
@@ -59,7 +59,7 @@
 		"gameTime" : "2026-12-03T02:15Z",
 		"channel" : "ESPN",
 		"foxId" : 401906763,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 6,
