@@ -22,7 +22,9 @@
 		"gameTime" : "2026-12-02T02:00Z",
 		"channel" : "ESPN2",
 		"foxId" : 401906870,
-		"active" : true
+		"awayScore" : 77,
+		"homeScore" : 64,
+		"cover" : "TEX"
     },
 	{
 		"gameId" : 3,
@@ -33,7 +35,9 @@
 		"gameTime" : "2026-12-02T02:00Z",
 		"channel" : "ACCN",
 		"foxId" : 401920383,
-		"active" : true
+		"awayScore" : 72,
+		"homeScore" : 66,
+		"cover" : "MISS"
     },
 	{
 		"gameId" : 4,
