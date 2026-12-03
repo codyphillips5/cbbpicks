@@ -61,7 +61,9 @@
 		"gameTime" : "2026-12-03T02:15Z",
 		"channel" : "ESPN",
 		"foxId" : 401906763,
-		"active" : true
+		"awayScore" : 68,
+		"homeScore" : 101,
+		"cover" : "MIA"
     },
 	{
 		"gameId" : 6,
