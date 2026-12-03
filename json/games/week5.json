@@ -48,7 +48,9 @@
 		"gameTime" : "2026-12-03T00:15Z",
 		"channel" : "ACCN",
 		"foxId" : 401921647,
-		"active" : true
+		"awayScore" : 82,
+		"homeScore" : 67,
+		"cover" : "VANDY"
     },
 	{
 		"gameId" : 5,
