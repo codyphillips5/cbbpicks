@@ -70,11 +70,11 @@
 		"awayTeam" : "UCONN",
 		"homeTeam" : "ILL",
 		"favorite" : "ILL",
-		"spread" : 5.5,
+		"spread" : 4.5,
 		"gameTime" : "2026-12-05T00:00Z",
 		"channel" : "FOX",
 		"foxId" : 401913532,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 7,
