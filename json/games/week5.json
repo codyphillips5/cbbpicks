@@ -74,40 +74,42 @@
 		"gameTime" : "2026-12-05T00:00Z",
 		"channel" : "FOX",
 		"foxId" : 401913532,
-		"active" : true
+		"awayScore" : 68,
+		"homeScore" : 90,
+		"cover" : "ILL"
     },
 	{
 		"gameId" : 7,
 		"awayTeam" : "NEB",
 		"homeTeam" : "CREIGH",
-		"favorite" : "NEB",
+		"favorite" : "CREIGH",
 		"spread" : 1.5,
 		"gameTime" : "2026-12-05T18:00Z",
 		"channel" : "TNT",
 		"foxId" : 401909497,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 8,
 		"awayTeam" : "SMU",
 		"homeTeam" : "DEPAUL",
 		"favorite" : "DEPAUL",
-		"spread" : "-",
+		"spread" : 7.5,
 		"gameTime" : "2026-12-05T22:30Z",
 		"channel" : "TNT",
 		"foxId" : 401909508,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 9,
 		"awayTeam" : "XAV",
 		"homeTeam" : "CIN",
 		"favorite" : "CIN",
-		"spread" : "-",
+		"spread" : 4.5,
 		"gameTime" : "2026-12-06T01:00Z",
 		"channel" : "ESPN2",
 		"foxId" : 401909547,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 10,
@@ -118,7 +120,7 @@
 		"gameTime" : "2026-12-06T04:30Z",
 		"channel" : "FOX",
 		"foxId" : 401926138,
-		"active" : false
+		"active" : true
     }
   ]
 }
