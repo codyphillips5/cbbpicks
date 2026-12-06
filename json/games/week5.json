@@ -87,7 +87,9 @@
 		"gameTime" : "2026-12-05T18:00Z",
 		"channel" : "TNT",
 		"foxId" : 401909497,
-		"active" : true
+		"awayScore" : 78,
+		"homeScore" : 73,
+		"cover" : "NEB"
     },
 	{
 		"gameId" : 8,
@@ -98,7 +100,9 @@
 		"gameTime" : "2026-12-05T22:30Z",
 		"channel" : "TNT",
 		"foxId" : 401909508,
-		"active" : true
+		"awayScore" : 61,
+		"homeScore" : 57,
+		"cover" : "SMU"
     },
 	{
 		"gameId" : 9,
@@ -109,7 +113,9 @@
 		"gameTime" : "2026-12-06T01:00Z",
 		"channel" : "ESPN2",
 		"foxId" : 401909547,
-		"active" : true
+		"awayScore" : 81,
+		"homeScore" : 95,
+		"cover" : "CIN"
     },
 	{
 		"gameId" : 10,
