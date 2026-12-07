@@ -126,7 +126,11 @@
 		"gameTime" : "2026-12-06T04:30Z",
 		"channel" : "FOX",
 		"foxId" : 401926138,
-		"active" : true
+		"awayScore" : 81,
+		"homeScore" : 89,
+		"overtime" : true,
+		"numberOfOT" : 1,
+		"cover" : "UCLA"
     }
   ]
 }
