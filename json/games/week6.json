@@ -13,17 +13,6 @@
     },
 	{
 		"gameId" : 2,
-		"awayTeam" : "ALA",
-		"homeTeam" : "HOU",
-		"favorite" : "HOU",
-		"spread" : "-",
-		"gameTime" : "2026-12-08T23:30Z",
-		"channel" : "ESPN",
-		"foxId" : 401906764,
-		"active" : false
-    },
-	{
-		"gameId" : 3,
 		"awayTeam" : "WVU",
 		"homeTeam" : "PITT",
 		"favorite" : "PITT",
@@ -34,7 +23,7 @@
 		"active" : false
     },
 	{
-		"gameId" : 4,
+		"gameId" : 3,
 		"awayTeam" : "USU",
 		"homeTeam" : "BYU",
 		"favorite" : "BYU",
@@ -45,7 +34,7 @@
 		"active" : false
     },
 	{
-		"gameId" : 5,
+		"gameId" : 4,
 		"awayTeam" : "ISU",
 		"homeTeam" : "IOWA",
 		"favorite" : "IOWA",
@@ -56,7 +45,7 @@
 		"active" : false
     },
 	{
-		"gameId" : 6,
+		"gameId" : 5,
 		"awayTeam" : "GCU",
 		"homeTeam" : "MEM",
 		"favorite" : "MEM",
@@ -67,7 +56,7 @@
 		"active" : false
     },
 	{
-		"gameId" : 7,
+		"gameId" : 6,
 		"awayTeam" : "SJU",
 		"homeTeam" : "ALA",
 		"favorite" : "ALA",
@@ -78,7 +67,7 @@
 		"active" : false
     },
 	{
-		"gameId" : 8,
+		"gameId" : 7,
 		"awayTeam" : "MIA",
 		"homeTeam" : "TEX",
 		"favorite" : "TEX",
@@ -89,7 +78,7 @@
 		"active" : false
     },
 	{
-		"gameId" : 9,
+		"gameId" : 8,
 		"awayTeam" : "STMARY",
 		"homeTeam" : "UNM",
 		"favorite" : "UNM",
@@ -100,7 +89,7 @@
 		"active" : false
     },
 	{
-		"gameId" : 10,
+		"gameId" : 9,
 		"awayTeam" : "USC",
 		"homeTeam" : "TTU",
 		"favorite" : "TTU",
@@ -108,6 +97,17 @@
 		"gameTime" : "2026-12-13T19:00Z",
 		"channel" : "ESPN2",
 		"foxId" : 401921136,
+		"active" : false
+    },
+	{
+		"gameId" : 10,
+		"awayTeam" : "LSU",
+		"homeTeam" : "HOU",
+		"favorite" : "HOU",
+		"spread" : "-",
+		"gameTime" : "2026-12-13T20:30Z",
+		"channel" : "ESPN",
+		"foxId" : 401921705,
 		"active" : false
     }
   ]
