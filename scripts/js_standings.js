@@ -4,7 +4,7 @@ var lastName = "";
 var standings, usersList;
 var weekList = "";
 
-var standWeek = 4;
+var standWeek = 5;
 for (var y = 1; y <= standWeek; y++) {
 	weekList = weekList + `<th scope="col" class="bg-light text-center bg-gradient">Week ${y}</th>`;
 }
