@@ -23,7 +23,7 @@ auth.onAuthStateChanged(user => {
 })
 var icon = "";
 var coversTeam = [];
-var weekNum = 5;
+var weekNum = 6;
 var fn = "";
 if (typeof CBBApi !== 'undefined') {
 	CBBApi.fetchUsers()

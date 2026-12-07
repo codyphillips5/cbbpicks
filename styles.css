@@ -164,6 +164,30 @@ th, td {
   left:0px;
   background-color:white;
 }
+#standings-table
+{
+  border-collapse: separate;
+  border-spacing: 0;
+}
+#standings-table .rank-col
+{
+  position: sticky;
+  left: 0;
+  z-index: 3;
+  width: 3.5rem;
+  min-width: 3.5rem;
+  text-align: center;
+}
+#standings-table th.first-col
+{
+  left: 3.5rem;
+  z-index: 2;
+}
+#standings-table td.first-col
+{
+  position: static;
+  left: auto;
+}
 
 .center {
   display: block;

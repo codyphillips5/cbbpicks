@@ -9,7 +9,7 @@ for (var y = 1; y <= standWeek; y++) {
 	weekList = weekList + `<th scope="col" class="bg-light text-center bg-gradient">Week ${y}</th>`;
 }
 
-var tableStart = `<div class="table-responsive"> <table class="table table-hover" id="standings-table"><thead><tr><th class="first-col bg-light" scope="col">Name</th>${weekList}<th scope="col" class="bg-light text-center bg-gradient">Total</th><th scope="col" class="bg-light text-center bg-gradient">Percent</th></tr></thead><tbody>`;
+var tableStart = `<div class="table-responsive"> <table class="table table-hover" id="standings-table"><thead><tr><th class="rank-col bg-light text-center" scope="col">Rank</th><th class="first-col bg-light" scope="col">Name</th>${weekList}<th scope="col" class="bg-light text-center bg-gradient">Total</th><th scope="col" class="bg-light text-center bg-gradient">Percent</th></tr></thead><tbody>`;
 
 
 Promise.all([CBBApi.fetchStandings(), CBBApi.fetchUsers()])
@@ -35,7 +35,7 @@ Promise.all([CBBApi.fetchStandings(), CBBApi.fetchUsers()])
 					}
 				}
 			}
-			tableUser += `<tr><th class="first-col bg-light bg-gradient">${firstName + " " + lastName}</th>`;
+			tableUser += `<tr><th class="rank-col bg-light bg-gradient text-center"></th><th class="first-col bg-light bg-gradient">${firstName + " " + lastName}</th>`;
 
 			for(var stand = 1; stand <= standWeek; stand++) {
 				pointTotal = pointTotal + standings[key][i]["week_" + stand];
@@ -114,5 +114,24 @@ function sortTable(n) {
         switching = true;
       }
     }
+  }
+  assignRanks();
+}
+
+function assignRanks() {
+  var table = document.getElementById("standings-table");
+  if (!table) {
+    return;
+  }
+  var rows = table.rows;
+  var totals = [];
+  for (var i = 1; i < rows.length; i++) {
+    var cells = rows[i].getElementsByTagName("TD");
+    totals.push(Number(cells[cells.length - 2].innerHTML));
+  }
+  for (var k = 0; k < totals.length; k++) {
+    var rankCell = rows[k + 1].getElementsByTagName("TH")[0];
+    var tiedWithRowAbove = k > 0 && totals[k] === totals[k - 1];
+    rankCell.textContent = tiedWithRowAbove ? "" : String(k + 1);
   }
 }
