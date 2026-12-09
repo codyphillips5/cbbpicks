@@ -18,22 +18,22 @@
 		"awayTeam" : "WVU",
 		"homeTeam" : "PITT",
 		"favorite" : "WVU",
-		"spread" : 1.5,
+		"spread" : 2.5,
 		"gameTime" : "2026-12-09T23:00Z",
 		"channel" : "ESPN2",
 		"foxId" : 401909712,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 3,
 		"awayTeam" : "USU",
 		"homeTeam" : "BYU",
 		"favorite" : "BYU",
-		"spread" : 3.5,
+		"spread" : 5.5,
 		"gameTime" : "2026-12-10T03:00Z",
 		"channel" : "FS1",
 		"foxId" : 401921743,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 4,
