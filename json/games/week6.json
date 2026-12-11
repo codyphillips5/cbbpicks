@@ -57,11 +57,11 @@
 		"awayTeam" : "GCU",
 		"homeTeam" : "MEM",
 		"favorite" : "MEM",
-		"spread" : 2.5,
+		"spread" : 1.5,
 		"gameTime" : "2026-12-12T01:00Z",
 		"channel" : "ESPN+",
 		"foxId" : 401911402,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 6,
