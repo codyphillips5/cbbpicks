@@ -61,18 +61,22 @@
 		"gameTime" : "2026-12-12T01:00Z",
 		"channel" : "ESPN+",
 		"foxId" : 401911402,
-		"active" : true
+		"awayScore" : 84,
+		"homeScore" : 78,
+		"overtime" : true,
+		"numberOfOT" : 1,
+		"cover" : "GCU"
     },
 	{
 		"gameId" : 6,
 		"awayTeam" : "SJU",
 		"homeTeam" : "ALA",
 		"favorite" : "SJU",
-		"spread" : 4.5,
+		"spread" : 3.5,
 		"gameTime" : "2026-12-12T20:30Z",
 		"channel" : "ESPN",
 		"foxId" : 401906765,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 7,
@@ -83,18 +87,18 @@
 		"gameTime" : "2026-12-12T22:30Z",
 		"channel" : "ESPN",
 		"foxId" : 401906872,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 8,
 		"awayTeam" : "STMARY",
 		"homeTeam" : "UNM",
 		"favorite" : "UNM",
-		"spread" : "-",
+		"spread" : 5.5,
 		"gameTime" : "2026-12-12T23:30Z",
 		"channel" : "CBSSN",
 		"foxId" : 401917568,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 9,
