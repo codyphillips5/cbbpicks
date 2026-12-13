@@ -89,7 +89,11 @@
 		"gameTime" : "2026-12-12T22:30Z",
 		"channel" : "ESPN",
 		"foxId" : 401906872,
-		"active" : true
+		"overtime" : true,
+		"numberOfOT" : 1,
+		"awayScore" : 80,
+		"homeScore" : 85,
+		"cover" : "TEX"
     },
 	{
 		"gameId" : 8,
@@ -100,18 +104,22 @@
 		"gameTime" : "2026-12-12T23:30Z",
 		"channel" : "CBSSN",
 		"foxId" : 401917568,
-		"active" : true
+		"overtime" : true,
+		"numberOfOT" : 1,
+		"awayScore" : 91,
+		"homeScore" : 92,
+		"cover" : "STMARY"
     },
 	{
 		"gameId" : 9,
 		"awayTeam" : "USC",
 		"homeTeam" : "TTU",
 		"favorite" : "TTU",
-		"spread" : 3.5,
+		"spread" : 5.5,
 		"gameTime" : "2026-12-13T19:00Z",
 		"channel" : "ESPN2",
 		"foxId" : 401921136,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 10,
@@ -122,7 +130,7 @@
 		"gameTime" : "2026-12-13T20:30Z",
 		"channel" : "ESPN",
 		"foxId" : 401921705,
-		"active" : false
+		"active" : true
     }
   ]
 }
