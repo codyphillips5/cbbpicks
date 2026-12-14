@@ -119,7 +119,9 @@
 		"gameTime" : "2026-12-13T19:00Z",
 		"channel" : "ESPN2",
 		"foxId" : 401921136,
-		"active" : true
+		"awayScore" : 69,
+		"homeScore" : 63,
+		"cover" : "USC"
     },
 	{
 		"gameId" : 10,
@@ -130,7 +132,9 @@
 		"gameTime" : "2026-12-13T20:30Z",
 		"channel" : "ESPN",
 		"foxId" : 401921705,
-		"active" : true
+		"awayScore" : 76,
+		"homeScore" : 63,
+		"cover" : "LSU"
     }
   ]
 }
