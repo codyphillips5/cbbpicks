@@ -18,7 +18,7 @@
 		"awayTeam" : "UNC",
 		"homeTeam" : "NCST",
 		"favorite" : "NCST",
-		"spread" : "-",
+		"spread" : 1.5,
 		"gameTime" : "2026-12-16T00:00Z",
 		"channel" : "ESPN2",
 		"foxId" : 401912713,
