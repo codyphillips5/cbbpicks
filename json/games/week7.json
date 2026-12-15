@@ -26,13 +26,13 @@
     },
 	{
 		"gameId" : 3,
-		"awayTeam" : "MEM",
-		"homeTeam" : "TEX",
-		"favorite" : "TEX",
-		"spread" : "-",
-		"gameTime" : "2026-12-17T02:00Z",
+		"awayTeam" : "ALA",
+		"homeTeam" : "USF",
+		"favorite" : "ALA",
+		"spread" : 7.5,
+		"gameTime" : "2026-12-17T00:00Z",
 		"channel" : "ESPN2",
-		"foxId" : 401906873,
+		"foxId" : 401906766,
 		"active" : false
     },
 	{
