@@ -22,7 +22,7 @@
 		"gameTime" : "2026-12-16T00:00Z",
 		"channel" : "ESPN2",
 		"foxId" : 401912713,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 3,
