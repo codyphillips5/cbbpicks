@@ -9,7 +9,9 @@
 		"gameTime" : "2026-12-15T03:00Z",
 		"channel" : "CBSSN",
 		"foxId" : 401921737,
-		"active" : true
+		"awayScore" : 81,
+		"homeScore" : 83,
+		"cover" : "OREST"
     },
 	{
 		"gameId" : 2,
