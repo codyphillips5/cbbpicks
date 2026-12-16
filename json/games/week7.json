@@ -31,11 +31,11 @@
 		"awayTeam" : "ALA",
 		"homeTeam" : "USF",
 		"favorite" : "ALA",
-		"spread" : 6.5,
+		"spread" : 8.5,
 		"gameTime" : "2026-12-17T00:00Z",
 		"channel" : "ESPN2",
 		"foxId" : 401906766,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 4,
