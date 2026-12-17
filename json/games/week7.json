@@ -63,17 +63,6 @@
     },
 	{
 		"gameId" : 6,
-		"awayTeam" : "SETON",
-		"homeTeam" : "GTOWN",
-		"favorite" : "GTOWN",
-		"spread" : "-",
-		"gameTime" : "2026-12-19T17:00Z",
-		"channel" : "truTV",
-		"foxId" : 401920571,
-		"active" : false
-    },
-	{
-		"gameId" : 7,
 		"awayTeam" : "GONZ",
 		"homeTeam" : "MSU",
 		"favorite" : "MSU",
@@ -81,6 +70,17 @@
 		"gameTime" : "2026-12-19T22:00Z",
 		"channel" : "CBS",
 		"foxId" : 401921675,
+		"active" : false
+    },
+	{
+		"gameId" : 7,
+		"awayTeam" : "ARK",
+		"homeTeam" : "ZONA",
+		"favorite" : "ZONA",
+		"spread" : "-",
+		"gameTime" : "2026-12-19T23:30Z",
+		"channel" : "ESPN",
+		"foxId" : 401909747,
 		"active" : false
     },
 	{
