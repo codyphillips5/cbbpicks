@@ -101,13 +101,13 @@
     },
 	{
 		"gameId" : 10,
-		"awayTeam" : "TBD",
-		"homeTeam" : "TBD",
-		"favorite" : "TBD",
+		"awayTeam" : "WICHST",
+		"homeTeam" : "CHAR",
+		"favorite" : "CHAR",
 		"spread" : "-",
-		"gameTime" : "",
+		"gameTime" : "2027-01-03T20:00Z",
 		"channel" : "",
-		"foxId" : "",
+		"foxId" : 401927639,
 		"active" : false
     }
   ]
