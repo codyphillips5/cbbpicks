@@ -79,13 +79,13 @@
     },
 	{
 		"gameId" : 8,
-		"awayTeam" : "TBD",
-		"homeTeam" : "TBD",
-		"favorite" : "TBD",
+		"awayTeam" : "MURR",
+		"homeTeam" : "BEL",
+		"favorite" : "BEL",
 		"spread" : "-",
-		"gameTime" : "",
+		"gameTime" : "2027-02-20T23:00Z",
 		"channel" : "",
-		"foxId" : "",
+		"foxId" : 401922605,
 		"active" : false
     },
 	{
