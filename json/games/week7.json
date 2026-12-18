@@ -44,7 +44,7 @@
 		"awayTeam" : "HPU",
 		"homeTeam" : "LSU",
 		"favorite" : "LSU",
-		"spread" : "-",
+		"spread" : 7.5,
 		"gameTime" : "2026-12-19T01:00Z",
 		"channel" : "SECN+",
 		"foxId" : 401920419,
