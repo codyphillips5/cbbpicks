@@ -48,18 +48,20 @@
 		"gameTime" : "2026-12-19T01:00Z",
 		"channel" : "SECN+",
 		"foxId" : 401920419,
-		"active" : true
+		"awayScore" : 74,
+		"homeScore" : 113,
+		"cover" : "LSU"
     },
 	{
 		"gameId" : 5,
 		"awayTeam" : "KAN",
 		"homeTeam" : "OSU",
 		"favorite" : "KAN",
-		"spread" : 7.5,
+		"spread" : 6.5,
 		"gameTime" : "2026-12-19T17:00Z",
 		"channel" : "CBS",
 		"foxId" : 401909793,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 6,
@@ -70,29 +72,29 @@
 		"gameTime" : "2026-12-19T22:00Z",
 		"channel" : "CBS",
 		"foxId" : 401921675,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 7,
 		"awayTeam" : "ARK",
 		"homeTeam" : "ZONA",
 		"favorite" : "ZONA",
-		"spread" : 6.5,
+		"spread" : 7.5,
 		"gameTime" : "2026-12-19T23:30Z",
 		"channel" : "ESPN",
 		"foxId" : 401909747,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 8,
 		"awayTeam" : "NCST",
 		"homeTeam" : "MISS",
 		"favorite" : "MISS",
-		"spread" : 4.5,
+		"spread" : 6.5,
 		"gameTime" : "2026-12-20T00:00Z",
 		"channel" : "ESPNU",
 		"foxId" : 401918964,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 9,
@@ -103,7 +105,7 @@
 		"gameTime" : "2026-12-20T03:00Z",
 		"channel" : "USA",
 		"foxId" : 401921677,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 10,
