@@ -126,7 +126,9 @@
 		"gameTime" : "2026-12-20T20:00Z",
 		"channel" : "ESPN",
 		"foxId" : 401920433,
-		"active" : true
+		"awayScore" : 59,
+		"homeScore" : 70,
+		"cover" : "UVA"
     }
   ]
 }

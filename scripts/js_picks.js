@@ -186,17 +186,26 @@ Promise.all([CBBApi.fetchWeekGames(week), CBBApi.fetchTeams()])
 			}
 		}
 		arrayActive.forEach(myFunction);
-		active = xFile[key][first - 1].active;
+		// A finished week has every game scored and no active flag left.
+		if (first === 0 || !xFile[key][first - 1]) {
+			active = undefined;
+		}
+		else {
+			active = xFile[key][first - 1].active;
+		}
 	}
 	
 	console.log(activeDate);
   
 	// if current time is after start time of first game, lock
-	if (active !== undefined && !active) {
+	if (first === 0) {
+		document.getElementById("saver").innerHTML = `<button type="submit" disabled id="savePicks" class='btn btn-primary'>Picks Locked</button>`;
+	}
+	else if (active !== undefined && !active) {
 		document.getElementById("saver").innerHTML = `<button type="submit" id="savePicks" disabled class='btn btn-primary'>Lines Not Locked</button>`;
 	}
 	else {
-		if (date1.getTime() > activeDate.getTime()) {
+		if (activeDate && date1.getTime() > activeDate.getTime()) {
 			document.getElementById("saver").innerHTML = `<button type="submit" disabled id="savePicks" class='btn btn-primary'>Picks Locked</button>`;
 		}
 		else {
