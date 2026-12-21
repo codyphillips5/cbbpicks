@@ -101,13 +101,13 @@
     },
 	{
 		"gameId" : 10,
-		"awayTeam" : "TBD",
-		"homeTeam" : "TBD",
-		"favorite" : "TBD",
+		"awayTeam" : "UCIRV",
+		"homeTeam" : "UCSB",
+		"favorite" : "UCSB",
 		"spread" : "-",
-		"gameTime" : "",
-		"channel" : "",
-		"foxId" : "",
+		"gameTime" : "2027-01-31T02:00Z",
+		"channel" : "ESPN+",
+		"foxId" : 401917442,
 		"active" : false
     }
   ]
