@@ -68,17 +68,6 @@
     },
 	{
 		"gameId" : 7,
-		"awayTeam" : "GTOWN",
-		"homeTeam" : "UCONN",
-		"favorite" : "UCONN",
-		"spread" : "-",
-		"gameTime" : "2026-12-23T20:00Z",
-		"channel" : "NBCSN",
-		"foxId" : 401920578,
-		"active" : false
-    },
-	{
-		"gameId" : 8,
 		"awayTeam" : "UNM",
 		"homeTeam" : "BSU",
 		"favorite" : "BSU",
@@ -86,6 +75,17 @@
 		"gameTime" : "2026-12-23T20:30Z",
 		"channel" : "USA",
 		"foxId" : 401929173,
+		"active" : false
+    },
+	{
+		"gameId" : 8,
+		"awayTeam" : "MARQ",
+		"homeTeam" : "BUTLER",
+		"favorite" : "BUTLER",
+		"spread" : "-",
+		"gameTime" : "2026-12-23T23:00Z",
+		"channel" : "FS1",
+		"foxId" : 401920576,
 		"active" : false
     },
 	{
