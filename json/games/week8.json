@@ -72,14 +72,16 @@
 		"gameTime" : "2026-12-23T01:30Z",
 		"channel" : "ESPNU",
 		"foxId" : 401906813,
-		"active" : true
+		"awayScore" : 51,
+		"homeScore" : 73,
+		"cover" : "SMU"
     },
 	{
 		"gameId" : 7,
 		"awayTeam" : "UNM",
 		"homeTeam" : "BSU",
 		"favorite" : "UNM",
-		"spread" : 2.5,
+		"spread" : 3.5,
 		"gameTime" : "2026-12-23T20:30Z",
 		"channel" : "USA",
 		"foxId" : 401929173,
@@ -112,7 +114,7 @@
 		"awayTeam" : "SJU",
 		"homeTeam" : "SETON",
 		"favorite" : "SJU",
-		"spread" : 7.5,
+		"spread" : 8.5,
 		"gameTime" : "2026-12-24T01:00Z",
 		"channel" : "FS1",
 		"foxId" : 401920577,
