@@ -61,7 +61,9 @@
 		"gameTime" : "2026-12-23T01:30Z",
 		"channel" : "FS1",
 		"foxId" : 401920574,
-		"active" : true
+		"awayScore" : 65,
+		"homeScore" : 71,
+		"cover" : "XAV"
     },
 	{
 		"gameId" : 6,
