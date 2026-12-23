@@ -87,7 +87,9 @@
 		"gameTime" : "2026-12-23T20:30Z",
 		"channel" : "USA",
 		"foxId" : 401929173,
-		"active" : true
+		"awayScore" : 73,
+		"homeScore" : 61,
+		"cover" : "UNM"
     },
 	{
 		"gameId" : 8,
