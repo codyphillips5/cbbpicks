@@ -48,7 +48,9 @@
 		"gameTime" : "2026-12-22T23:30Z",
 		"channel" : "FS1",
 		"foxId" : 401920575,
-		"active" : true
+		"awayScore" : 64,
+		"homeScore" : 73,
+		"cover" : "NOVA"
     },
 	{
 		"gameId" : 5,
