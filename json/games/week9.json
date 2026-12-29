@@ -5,22 +5,22 @@
 		"awayTeam" : "SYR",
 		"homeTeam" : "FSU",
 		"favorite" : "FSU",
-		"spread" : "-",
+		"spread" : 2.5,
 		"gameTime" : "2026-12-29T23:00Z",
 		"channel" : "ACCN",
 		"foxId" : 401918093,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 2,
 		"awayTeam" : "SDSU",
 		"homeTeam" : "UCLA",
 		"favorite" : "UCLA",
-		"spread" : "-",
+		"spread" : 9.5,
 		"gameTime" : "2026-12-30T03:00Z",
 		"channel" : "FS1",
 		"foxId" : 401926140,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 3,
