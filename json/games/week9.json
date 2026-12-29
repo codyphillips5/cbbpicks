@@ -79,24 +79,24 @@
     },
 	{
 		"gameId" : 8,
-		"awayTeam" : "VANDY",
-		"homeTeam" : "TENN",
-		"favorite" : "TENN",
-		"spread" : "-",
-		"gameTime" : "2027-01-02T19:00Z",
-		"channel" : "ESPN/ESPN2",
-		"foxId" : 401902309,
-		"active" : false
-    },
-	{
-		"gameId" : 9,
 		"awayTeam" : "FLA",
 		"homeTeam" : "TEX",
 		"favorite" : "TEX",
 		"spread" : "-",
 		"gameTime" : "2027-01-02T23:00Z",
-		"channel" : "ESPN/ESPN2",
+		"channel" : "ESPN",
 		"foxId" : 401902310,
+		"active" : false
+    },
+	{
+		"gameId" : 9,
+		"awayTeam" : "VANDY",
+		"homeTeam" : "TENN",
+		"favorite" : "TENN",
+		"spread" : "-",
+		"gameTime" : "2027-01-02T19:00Z",
+		"channel" : "ESPN",
+		"foxId" : 401902309,
 		"active" : false
     },
 	{
