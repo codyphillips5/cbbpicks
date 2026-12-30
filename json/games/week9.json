@@ -9,7 +9,9 @@
 		"gameTime" : "2026-12-29T23:00Z",
 		"channel" : "ACCN",
 		"foxId" : 401918093,
-		"active" : true
+		"awayScore" : 53,
+		"homeScore" : 67,
+		"cover" : "SYR"
     },
 	{
 		"gameId" : 2,
