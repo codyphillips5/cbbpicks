@@ -110,7 +110,7 @@
 		"favorite" : "CHAR",
 		"spread" : "-",
 		"gameTime" : "2027-01-03T20:00Z",
-		"channel" : "ESPN2/ESPNU",
+		"channel" : "ESPN2",
 		"foxId" : 401927639,
 		"active" : false
     }
