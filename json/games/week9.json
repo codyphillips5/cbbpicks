@@ -22,7 +22,9 @@
 		"gameTime" : "2026-12-30T03:00Z",
 		"channel" : "FS1",
 		"foxId" : 401926140,
-		"active" : true
+		"awayScore" : 84,
+		"homeScore" : 85,
+		"cover" : "SDSU"
     },
 	{
 		"gameId" : 3,
@@ -33,7 +35,7 @@
 		"gameTime" : "2026-12-30T21:00Z",
 		"channel" : "ACCN",
 		"foxId" : 401918096,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 4,
@@ -44,7 +46,7 @@
 		"gameTime" : "2026-12-31T01:00Z",
 		"channel" : "CW",
 		"foxId" : 401918099,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 5,
