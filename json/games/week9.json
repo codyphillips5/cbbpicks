@@ -74,7 +74,7 @@
 		"gameTime" : "2027-01-02T17:00Z",
 		"channel" : "FOX",
 		"foxId" : 401922774,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 7,
@@ -85,18 +85,18 @@
 		"gameTime" : "2027-01-02T18:30Z",
 		"channel" : "CBS",
 		"foxId" : 401922776,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 8,
 		"awayTeam" : "FLA",
 		"homeTeam" : "TEX",
 		"favorite" : "TEX",
-		"spread" : 2.5,
+		"spread" : 1.5,
 		"gameTime" : "2027-01-02T23:00Z",
 		"channel" : "ESPN",
 		"foxId" : 401902310,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 9,
@@ -107,7 +107,7 @@
 		"gameTime" : "2027-01-03T01:00Z",
 		"channel" : "ESPN",
 		"foxId" : 401902309,
-		"active" : false
+		"active" : true
     },
 	{
 		"gameId" : 10,
